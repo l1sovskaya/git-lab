@@ -7,6 +7,7 @@ struct Student {
     char surname[50];
     char name[50];
     char group[20];
+    int age;            
     float avg_grade;
 };
 
@@ -31,6 +32,9 @@ int main()
         printf("  Enter group: ");
         scanf_s("%s", students[i].group, 20);
 
+        printf("  Enter age: ");   
+        scanf_s("%d", &students[i].age);
+
         printf("  Enter average grade: ");
         scanf_s("%f", &students[i].avg_grade);
     }
@@ -43,8 +47,8 @@ int main()
     {
         if (students[i].avg_grade > 3.5)
         {
-            printf("Surname: %s | Group: %s | Grade: %.2f\n",
-                students[i].surname, students[i].group, students[i].avg_grade);
+            printf("Surname: %s | Group: %s | Age: %d | Grade: %.2f\n",
+                students[i].surname, students[i].group, students[i].age, students[i].avg_grade);
             found = 1;
         }
     }
